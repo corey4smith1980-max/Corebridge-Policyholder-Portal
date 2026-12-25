@@ -1,0 +1,6 @@
+{
+  "name": "Corebridge Policyholder Portal",
+  "description": "Self-service life insurance policyholder portal for payment frequency management, billing methods, policy overview, and documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
